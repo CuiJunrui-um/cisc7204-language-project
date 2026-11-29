@@ -65,11 +65,11 @@ both counted as "endangered". The analysis cannot rank areas by how close indivi
 to disappearing, and it makes no causal claim.
 
 **Project status**
-Complete. Pipeline, three figures, an interactive dashboard, and a 20-page report are in the
+Complete. Pipeline, three figures, an interactive dashboard, and a 25-page report are in the
 repository.
 
 **Repository**
-[cisc7204-language-project](https://github.com/YOUR-GITHUB-USERNAME/cisc7204-language-project)
+[cisc7204-language-project](https://github.com/CuiJunrui-um/cisc7204-language-project)
 
 ---
 
