@@ -56,9 +56,6 @@ The public GitHub repository holding this project:
 https://github.com/YOUR-GITHUB-USERNAME/cisc7204-language-project
 ```
 
-> Replace `YOUR-GITHUB-USERNAME` with the repository owner before submitting. The grader uses this
-> link to inspect the work outside the archive.
-
 ## 3. Run order
 
 Run from the archive root. Each step prints what it did.
