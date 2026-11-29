@@ -53,7 +53,7 @@ list above is imported anywhere in `pipeline/`.
 The public GitHub repository holding this project:
 
 ```
-https://github.com/YOUR-GITHUB-USERNAME/cisc7204-language-project
+https://github.com/CuiJunrui-um/cisc7204-language-project
 ```
 
 ## 3. Run order
