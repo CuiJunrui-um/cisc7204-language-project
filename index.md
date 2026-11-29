@@ -40,7 +40,17 @@ would have inflated the word-order sample by one.
 
 **Visualization**
 
+![The 8,296 documented languages with a macro-area](images/fig1_world_languages.png)
+
+*Figure 1 — Every documented language at its coordinate, coloured by macro-area.*
+
 ![Endangerment share by macro-area](images/fig3_endangerment_share.png)
+
+*Figure 3 — Endangered share of each area's own documented languages.*
+
+![Word-order distribution](images/fig2_word_order.png)
+
+*Figure 2 — Word-order types across the 1,375 languages that carry a value (16.6% of the mapped set).*
 
 **Key findings**
 Of the 8,296 documented languages with a macro-area, 1,375 (16.6%) carry a WALS word-order value,
